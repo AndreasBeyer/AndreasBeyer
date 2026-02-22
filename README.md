@@ -18,7 +18,7 @@
 
 ---
 
-## 🧑‍�� About Me
+## About Me
 
 I'm a **Senior Manager Software Engineering** at [DATEV eG](https://www.datev.de) in Nuremberg, Germany — leading the **Software Engineering Center of Excellence (CoE)**.
 
