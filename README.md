@@ -109,11 +109,11 @@ A production-grade IoT project with thread-safe state management, MQTT notificat
 
 Not everything runs on a CPU. When I'm not pushing commits, you'll find me here:
 
-- 📸 **Photography** — shooting life through the lens of a Canon EOS 7D
+- 📸 **Photography** — shooting life through the lens of a Canon EOS R8 and a EOS 7D
 - 🍽️ **Food** — appreciating good cuisine, one plate at a time
 - 🍷 **Wine & 🍸 Gin** — curating the finer things in life
 - 🏠 **Home Automation** — automating the smart home with [Home Assistant](https://www.home-assistant.io/), MQTT & Raspberry Pi
-- 💡 **Tech & Technology** — always curious about what's next
+- 💡 **Tech & Technology** — Software Engineering, Architecture, AI, Quantum; always curious about what's next
 
 > The same principles apply everywhere: good tooling, deliberate craft, and knowing when to automate — whether it's a deployment pipeline or your living room lights.
 
